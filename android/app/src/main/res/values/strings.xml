@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AcadJarvis</string>
+    <string name="title_activity_main">AcadJarvis</string>
+    <string name="package_name">com.jcrepuela.acadjarvis</string>
+    <string name="custom_url_scheme">com.jcrepuela.acadjarvis</string>
+</resources>
